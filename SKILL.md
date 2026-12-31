@@ -1,3 +1,8 @@
+---
+name: markdown-formatting
+description: 通用 Markdown 排版规则。写、改、重排 Markdown 文档（计划、报告、清单、说明等）时使用：结论前置、结构顺序、活泼版（标题带 emoji）与简洁版（无 emoji 序号）两种风格、标题/列表/表格/引用等元素用法、完成后自查。只改排版，不改内容。
+---
+
 # Markdown Formatting（Markdown 文档排版）
 
 写、改、重排 Markdown 文档时自动套用用户提供的《通用 Markdown 排版规则》原文（2026-12-31 用户确认照搬，不改写总结）。适用于计划、报告、清单、说明等所有文档输出；对话回复参照 ~/workspace/your_files/文字回复与文档排版规范.md。
